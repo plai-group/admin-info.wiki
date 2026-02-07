@@ -1,9 +1,7 @@
 # PLAI Admin Info 
 
-## Policies & Guides
-* [Travel Policy](https://github.com/plai-group/admin-info/blob/master/Travel.md)
-* [Tuition Policy](https://github.com/plai-group/admin-info/blob/master/Tuition.md)
-* [Funding Acknowledgement](https://github.com/plai-group/admin-info/blob/master/Funding%20Acknowledgment.md)
+Take a look at the pages on the right to review our policies and guides.
+
 * [Cluster Guide](https://github.com/plai-group/cluster-docs/wiki)
 * [Group publications](https://github.com/plai-group/bibliography)
 * [Frank's Minfesto and FAQ](https://github.com/plai-group/manifesto)
