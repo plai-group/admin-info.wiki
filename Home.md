@@ -1,6 +1,6 @@
 # PLAI Admin Info 
 
-Take a look at the pages on the right to review our policies and guides.
+Take a look at the pages on the right to review lab policies and resources.
 
 * [Cluster Guide](https://github.com/plai-group/cluster-docs/wiki)
 * [Group publications](https://github.com/plai-group/bibliography)
