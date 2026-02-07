@@ -37,7 +37,7 @@ We ask that you pay upfront for costs, and then we will use UBC formal process t
 
 Once approved, the expense amount will be directly deposited into your account.
 
-## Resources:
+## Resources
 * Please apply for [grad student](https://www.grad.ubc.ca/awards/graduate-student-travel-fund), [post-doc](https://www.postdocs.ubc.ca/award/pdf-travel-awards), or other travel awards to help offset costs
 * [UBC's per diem policy](https://finance.ubc.ca/travel/reconcile/meals-diem)
 * [Instructions](https://ubc.service-now.com/selfservice?id=kb_article_view&sysparm_article=KB0016823) to complete the expense report (scroll down to instructions)
