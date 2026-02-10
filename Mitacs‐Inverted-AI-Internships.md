@@ -26,5 +26,5 @@ The **[COI Acknolwedgement](https://drive.google.com/file/d/1hxlLuOiOwleyZy3nkNW
 - Can I take a break between IUs? Yes, if your supervisor approves. 
 
 **Engaging with Mitacs**
-- Will Mitacs contact me? Only to complete their mid-term & exit surveys - these are opportunities to give them feedback directly. 
+- Will Mitacs contact me? Only to complete their mid-term & exit surveys (opportunities to give them feedback directly). 
 - Are there any other Mitacs benefits? Yes, Mitacs offers professional development via their [EDGE training platform](https://edge-reg.mitacs.ca/).
