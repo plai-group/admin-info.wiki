@@ -18,7 +18,7 @@ The **[COI Acknolwedgement](https://drive.google.com/file/d/1hxlLuOiOwleyZy3nkNW
 **Inverted AI / UBC relationship**
 - Am I still a student during my internship? Yes, in every way (student benefits, degree timeline expectations, course requirements, tuition costs, etc). 
 - Am I paid by Inverted AI? Indirectly yes; Inverted AI and Mitacs both fund the project, while UBC distributes the funding. 
-- Where am I expected to work? A combination of Inverted AI/UBC is normal, details should be discussed with your supervisor. 
+- Where do I work? A combination of Inverted AI/UBC is normal, details should be discussed with your supervisor. 
 
 **Mitacs Internship Units**
 - What's an internship unit (IU)? Formal guidelines from Mitacs, each IU is 4 months long and has a stipend requirement. 
