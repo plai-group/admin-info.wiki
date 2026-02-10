@@ -4,6 +4,7 @@ Take a look at the pages on the right to review lab policies and resources.
 
 ## Other Guides
 * [Cluster Guide](https://github.com/plai-group/cluster-guide/wiki)
+* [PhD Program Guide](https://www.cs.ubc.ca/students/grad/graduate-programs/phd-program)
 
 ## Additional Resources
 * [Presentation/Poster Templates + Logos](https://drive.google.com/drive/folders/1PKyd94n4KxsneM_wkTsMFACFz1s1bPK2?usp=sharing)
