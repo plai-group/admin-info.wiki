@@ -1,5 +1,5 @@
 # Website Publications
-The publications page on the <a href="https://plai.cs.ubc.ca/publications/">PLAI website</a> is powered by <strong><a href="https://bibbase.org/">BibBase</a></strong>, which reads <code>group_publications.bib</code> directly from its raw GitHub URL and renders it as a custom formatted, searchable publication list. When the file is updated on GitHub, BibBase reflects the changes automatically on the next page load.
+The publications page on the <a href="https://plai.cs.ubc.ca/publications/">PLAI website</a> is powered by <strong><a href="https://bibbase.org/">BibBase</a></strong>, which reads <code>bibliography/group_publications.bib</code> directly from its GitHub URL and renders it as a custom formatted, searchable publication list. When the file is updated on GitHub, BibBase reflects the changes automatically on the next page load.
 
 ## Adding a Publication
 **BibTex export:** If your paper is indexed on <strong>arXiv</strong> or has a <strong>DOI</strong>, export a BibTeX entry from there (arXiv has an Export BibTeX option in the sidebar; <a href="https://www.doi2bib.org/">doi2bib.org</a> works well for DOIs). Then open <code>group_publications.bib</code> in GitHub, paste your entry at the top of the file, and commit.
