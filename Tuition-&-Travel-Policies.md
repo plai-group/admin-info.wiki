@@ -32,7 +32,7 @@ When booking travel, we encourage you to coordinate with other participating gro
 We ask that you pay upfront for costs, and then we will use UBC formal process to reimburse you from lab funds. Do not book your trip without getting approval for spending!
 
 1. Keep all the receipts! This helps with UBC's reimbursement process. 
-2. After your trip; submit an [expense request in Workday](https://irp.ubc.ca/sites/integrated-renewal.ubc.ca/files/images/How%20Do%20I%20-%20Get%20Reimbursed%20for%20Expenses.pdf)
+2. After your trip; submit an [expense request in Workday](https://ubc.service-now.com/selfservice?id=kb_article&sys_id=0b48d5aaebeaba50d074f2acbad0cd23&table=kb_knowledge)
      * The "grant" field determines where your costs are charged. Check with the lab manager for which grant to use.
 
 Once approved, the expense amount will be directly deposited into your account.
