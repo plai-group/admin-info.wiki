@@ -2,7 +2,7 @@
 
 To add new students to our Mitacs project with Inverted AI, please submit this [form](https://forms.gle/W1MofbnSk1z8knnN9) with the below required documents. 
 
-The **[New Intern Profile](https://drive.google.com/file/d/1UNzE1wf9g1DJHQnwT4w7Ui0LQlN0jghI/view?usp=sharing)** is to:
+The **[New Intern Profile](https://docs.google.com/document/d/1JIYeXkUQBA0BAlxg0CdklWjFnSglkZ1I/edit?usp=sharing&ouid=108656075723650367303&rtpof=true&sd=true)** is to:
 - Set up your profile (personal/demographic info, eligibility, CV) with Mitacs
 - Add you to our project (_Deep Model-Based Infraction-Free Prediction and Planning_)
      - Including your IU details, and research role
