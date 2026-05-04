@@ -30,7 +30,7 @@
 | 16 | Xiaoxuan |
 | 17 | Ayanfe |
 | 18 | / |
-| 19 | / |
+| 19 | Chris |
 | 20 | / |
 | 21 | Loud Laptops |
 
