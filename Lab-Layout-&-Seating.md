@@ -19,8 +19,8 @@
 | 5 | / |
 | 6 | Hamed |
 | 7 | / |
-| 8 | Nathan |
-| 9 | Charlie |
+| 8 | Charlie |
+| 9 | / |
 | 10 | Larry |
 | 11 | Cedar |
 | 12 | Matt |
