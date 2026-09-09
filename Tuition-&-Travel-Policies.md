@@ -7,8 +7,8 @@ In addition to UBC support, it is PLAI policy to cover all outstanding tuition/f
 ## Procedure
 
 1. Accept all available awards (may not appear until close to the deadline)
-2. Submit our [tuition reimbursement form](https://forms.gle/ekwrp7Cb64LNSmSH6)
-3. Ensure you pay your tuition/fees before the [due dates](https://vancouver.calendar.ubc.ca/fees/policies-fees#15539-pay-and-due) to avoid late fees
+2. Pay your tuition/fees up front & before the [due dates](https://vancouver.calendar.ubc.ca/fees/policies-fees#15539-pay-and-due) to avoid late fees
+3. Submit our [tuition reimbursement form](https://forms.gle/ekwrp7Cb64LNSmSH6)
 
 Your stipend will be increased proportionally to your costs.
   
