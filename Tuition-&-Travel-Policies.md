@@ -21,7 +21,7 @@ Your tuition costs will be paid back to you via UBC paychecks.
 ***
 
 
-# Travel Policy
+# Travel & Reimbursement Policy
 
 PLAI supports travel to conferences/workshops to present your work. The lead author is guaranteed lab funding, additional authors may also be supported - ask Frank for confirmation.
 
